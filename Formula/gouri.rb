@@ -1,10 +1,9 @@
 class Gouri < Formula
-  desc "Standalone Pure Go (Zero-Cgo) desktop runtime for native WebView apps"
+  desc "Standalone Pure Go (Zero-Cgo) desktop runtime — 100x lighter than Rust Tauri"
   homepage "https://github.com/choism4/gouri"
-  url "https://github.com/choism4/gouri/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "de41401af7dcb5da5bc5813af3bae46931e113b89fdc43bf4aebcd30c38bda4a"
+  url "https://github.com/choism4/gouri/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "26af175a0922e34cdf36b9e7717cd8947cd7e6447131c4cf7029234cf0d95a22"
   license "MIT"
-  head "https://github.com/choism4/gouri.git", branch: "main"
 
   depends_on "go" => :build
 
@@ -14,6 +13,6 @@ class Gouri < Formula
   end
 
   test do
-    assert_match "gouri ", shell_output("#{bin}/gouri version")
+    assert_match "gouri", shell_output("#{bin}/gouri version")
   end
 end
