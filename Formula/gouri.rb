@@ -1,8 +1,8 @@
 class Gouri < Formula
   desc "Standalone Pure Go (Zero-Cgo) desktop runtime — 100x lighter than Rust Tauri"
   homepage "https://github.com/choism4/gouri"
-  url "https://github.com/choism4/gouri/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "983ac8774b51011561fa3300098ac6093cf310433a0fba39b85bf1274fe396b1"
+  url "https://github.com/choism4/gouri/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "c6791e0ba738d7360290e3089d0489599040bdded8f42083f18738ad2a25bd26"
   license "MIT"
 
   depends_on "go" => :build
